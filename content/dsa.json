@@ -775,6 +775,10 @@
           1
         ],
         false
+      ]
+    ]
+  },
+  {
     "id": "first-unique-character",
     "track": "DSA",
     "topic": "Strings",
